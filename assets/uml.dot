@@ -1,0 +1,13 @@
+digraph UML {
+  rankdir=TB; node [shape=record, fontname="Helvetica", style=filled, fillcolor="#f2f5f7"]; edge [fontname="Helvetica", fontsize=10];
+  main [label="main.py|+ main()"];
+  app [label="app.py|Interfaz Streamlit"];
+  loader [label="DatasetLoader|- root\l- seed\l|+ load()\l+ split_validation()\l"];
+  pre [label="ImagePreprocessor|- size\l|+ read()\l+ process()\l"];
+  feat [label="FeatureExtractor|+ names()\l+ histogram()\l+ extract()\l"];
+  anom [label="PCAAnomalyDetector|- variance\l- quantile\l- threshold_\l|+ fit()\l+ calibrate()\l+ score_samples()\l+ predict()\l"];
+  sup [label="supervised_model()|Pipeline sklearn\nStandardScaler / PCA / KNN o SVM"];
+  met [label="evaluation.py|+ metrics()"];
+  stored [label="Artefactos|Modelos Joblib\nResultados CSV"];
+  main -> loader [label="usa"]; main -> pre; main -> feat; main -> sup; main -> anom; main -> met; main -> stored [label="genera"]; app -> stored [label="lee"]; app -> pre; app -> feat; app -> anom [style=dashed, label="inferencia"];
+}

@@ -1,0 +1,16 @@
+digraph Pipeline {
+  rankdir=TB; node [shape=box, style="rounded,filled", fillcolor="#edf4eb", fontname="Helvetica"]; edge [fontname="Helvetica"];
+  a [label="Dataset Kaggle\nImágenes + etiquetas"];
+  b [label="Catálogo Pandas\nHash y eliminación de duplicados exactos"];
+  c [label="OpenCV\nRedimensionado, HSV, máscara opcional"];
+  d [label="NumPy / LBP\nVector de 67 características"];
+  e [label="Train / validación / test\nPor fruta"];
+  f [label="StandardScaler\nAjustado en train"];
+  g [label="PCA opcional\n80%, 90%, 95% de varianza"];
+  h [label="KNN / SVM\nPredicción binaria"];
+  i [label="PCA entrenado solo con frescas\nReconstrucción de características"];
+  j [label="Error cuadrático medio\nUmbral calibrado en validación"];
+  k [label="Comparación en validación\nSelección y evaluación final en test"];
+  l [label="Modelos Joblib + métricas CSV\nAplicación Streamlit"];
+  a -> b -> c -> d -> e; e -> f; f -> g -> h; f -> h [label="sin PCA"]; e -> i -> j; h -> k; j -> k; k -> l;
+}
