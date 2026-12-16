@@ -6,8 +6,8 @@ apples,hsv,0.0
 banana,hsv,0.0
 oranges,hsv,0.0
 apples,otsu,0.0
-banana,otsu,0.017064846416382253
-oranges,otsu,0.0
+banana,otsu,0.02544529262086514
+oranges,otsu,0.014018691588785047
 apples,hsv_enhanced,0.0
 banana,hsv_enhanced,0.0
 oranges,hsv_enhanced,0.0

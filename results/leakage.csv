@@ -1,7 +1,7 @@
 fruit,partition,test_images,leaked_fraction
-apples,original,118,0.9322033898305084
-apples,grouped,103,0.0
-banana,original,62,1.0
-banana,grouped,60,0.0
-oranges,original,89,1.0
-oranges,grouped,86,0.0
+apples,original,996,1.0
+apples,grouped,1008,0.0
+banana,original,911,1.0
+banana,grouped,945,0.0
+oranges,original,791,1.0
+oranges,grouped,774,0.0
