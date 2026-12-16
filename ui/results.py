@@ -3,6 +3,7 @@ import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
 
+from ui.benchmark import render_benchmark
 from src.config import FRUITS, LABELS, METHODS, MODES, ROLES
 from ui.common import (BLUE, GRAY, METRICS, bars, confusion_chart, fruit_selector, number, pca_label,
                        percent, rgb, sample_image, show_chart, show_table, table)
@@ -18,7 +19,7 @@ def render():
     validation = table('validation_metrics')
     test, validation = (df[df.fruit == fruit] for df in (test, validation))
     tabs = st.tabs(['Evaluación final', 'Aporte de PCA', 'Preprocesamiento', 'Fuga de datos',
-                    'Aciertos y errores', 'Todos los experimentos'])
+                    'Aciertos y errores', 'Todos los experimentos', 'Rendimiento computacional'])
     with tabs[0]:
         _final(test, fruit)
     with tabs[1]:
@@ -31,6 +32,8 @@ def render():
         _examples(fruit)
     with tabs[5]:
         _all(validation)
+    with tabs[6]:
+        render_benchmark()
 
 
 def pca_effect(validation):

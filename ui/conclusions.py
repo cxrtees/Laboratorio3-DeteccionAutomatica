@@ -6,6 +6,7 @@ from src.config import FRUITS, METHODS
 from ui.common import bars, number, percent, table
 from ui.common import BLUE, GRAY
 from ui.results import pca_effect
+from ui.benchmark import benchmark_data, benchmark_conclusion
 
 
 def render():
@@ -78,6 +79,9 @@ def _findings(roles, validation, leakage):
 4. **La forma de evaluar importa.** Con la partición original el F1 es en promedio {number(abs(inflation))} puntos
    {'mayor' if inflation > 0 else 'menor'} que al separar por fotografía.
 ''')
+    benchmark = benchmark_data()
+    if benchmark is not None:
+        st.markdown('5. **Rendimiento computacional.** ' + benchmark_conclusion(benchmark))
 
 
 def _objectives(roles):
