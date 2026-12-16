@@ -1,0 +1,21 @@
+{
+  "preliminar": true,
+  "inicio": "2026-12-15T21:17:18-03:00",
+  "equipo": "vm",
+  "sistema": "Linux-6.18.44-fc-v1782-x86_64-with-glibc2.39",
+  "nucleos": 2,
+  "procesos_extraccion": 2,
+  "segundos_extraccion": 16.2,
+  "segundos_total": 19.4,
+  "carpeta_datos": "conjunto de prueba",
+  "imagenes": 1249,
+  "fotografias_originales": 449,
+  "caracteristicas": 75,
+  "configuraciones_por_fruta": 116,
+  "semilla": 42,
+  "python": "3.12.3",
+  "numpy": "1.26.4",
+  "pandas": "2.2.3",
+  "scikit-learn": "1.5.2",
+  "scikit-image": "0.24.0"
+}
