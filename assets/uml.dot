@@ -1,13 +1,40 @@
 digraph UML {
-  rankdir=TB; node [shape=record, fontname="Helvetica", style=filled, fillcolor="#f2f5f7"]; edge [fontname="Helvetica", fontsize=10];
-  main [label="main.py|+ main()"];
-  app [label="app.py|Interfaz Streamlit"];
-  loader [label="DatasetLoader|- root\l- seed\l|+ load()\l+ split_validation()\l"];
-  pre [label="ImagePreprocessor|- size\l|+ read()\l+ process()\l"];
-  feat [label="FeatureExtractor|+ names()\l+ histogram()\l+ extract()\l"];
-  anom [label="PCAAnomalyDetector|- variance\l- quantile\l- threshold_\l|+ fit()\l+ calibrate()\l+ score_samples()\l+ predict()\l"];
-  sup [label="supervised_model()|Pipeline sklearn\nStandardScaler / PCA / KNN o SVM"];
-  met [label="evaluation.py|+ metrics()"];
-  stored [label="Artefactos|Modelos Joblib\nResultados CSV"];
-  main -> loader [label="usa"]; main -> pre; main -> feat; main -> sup; main -> anom; main -> met; main -> stored [label="genera"]; app -> stored [label="lee"]; app -> pre; app -> feat; app -> anom [style=dashed, label="inferencia"];
+  graph [rankdir=TB, fontname="DejaVu Sans", nodesep=0.35, ranksep=0.75, splines=ortho, bgcolor=white, pad=0.3,
+         labelloc=t, fontsize=22, label="Diseño de software de FrutiScan (diagrama de clases UML)\n "];
+  node [shape=plain, fontname="DejaVu Sans", fontsize=11];
+  edge [fontname="DejaVu Sans", fontsize=10, color="#3f5a53", arrowhead=vee, style=dashed];
+
+  subgraph cluster_ui { label="Interfaz de usuario"; fontsize=15; style="rounded,filled"; color="#9db8af"; fillcolor="#f1f7f4";
+    app [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="5" bgcolor="white"><tr><td bgcolor="#d5e9e0"><b>«módulo» app.py</b></td></tr><tr><td align="left">navegación entre páginas</td></tr></table>>];
+    pages [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="5" bgcolor="white"><tr><td bgcolor="#d5e9e0"><b>«paquete» ui</b></td></tr><tr><td align="left" balign="left">analyze · batch · pca · intro<br/>method · results · conclusions<br/>common (carga con caché y gráficos)</td></tr></table>>];
+    {rank=same; app; pages}
+  }
+  subgraph cluster_logic { label="Lógica de la aplicación"; fontsize=15; style="rounded,filled"; color="#a9b9d6"; fillcolor="#f2f6fc";
+    analyzer [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="5" bgcolor="white"><tr><td bgcolor="#d6e3f7"><b>FruitAnalyzer</b></td></tr><tr><td align="left" balign="left">+ model_dir<br/>+ extractor: FeatureExtractor</td></tr><tr><td align="left" balign="left">+ available(fruit, role)<br/>+ artifact(fruit, role)<br/>+ explorer(fruit)<br/>+ features(image, mode, size)<br/>+ analyze(image, fruit, role): Analysis</td></tr></table>>];
+    analysis [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="5" bgcolor="white"><tr><td bgcolor="#d6e3f7"><b>«dataclass» Analysis</b></td></tr><tr><td align="left" balign="left">+ prediction, score, score_name<br/>+ processed, features, artifact</td></tr><tr><td align="left">+ is_anomaly_model</td></tr></table>>];
+    {rank=same; analyzer; analysis}
+  }
+  subgraph cluster_exp { label="Experimentación (servidor UCN)"; fontsize=15; style="rounded,filled"; color="#dcb995"; fillcolor="#fdf6ef";
+    main [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="5" bgcolor="white"><tr><td bgcolor="#f8e0c8"><b>«módulo» main.py</b></td></tr><tr><td align="left">+ main()</td></tr></table>>];
+    runner [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="5" bgcolor="white"><tr><td bgcolor="#f8e0c8"><b>ExperimentRunner</b></td></tr><tr><td align="left" balign="left">+ config: ExperimentConfig<br/>+ loader: DatasetLoader<br/>+ output, model_dir, jobs, tables</td></tr><tr><td align="left" balign="left">+ run()<br/>- _prepare()<br/>- _run_fruit(fruit)<br/>- _select(candidates)<br/>- _evaluate(...)</td></tr></table>>];
+    config [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="5" bgcolor="white"><tr><td bgcolor="#f8e0c8"><b>«dataclass» ExperimentConfig</b></td></tr><tr><td align="left" balign="left">+ size, seed, modes<br/>+ supervised, variances, quantiles</td></tr></table>>];
+    diagram [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="5" bgcolor="white"><tr><td bgcolor="#f8e0c8"><b>PipelineDiagram</b></td></tr><tr><td align="left">+ draw(target)</td></tr></table>>];
+  }
+  subgraph cluster_proc { label="Procesamiento de datos y modelos"; labelloc=b; fontsize=15; style="rounded,filled"; color="#b5b5b5"; fillcolor="#f7f7f7";
+    loader [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="5" bgcolor="white"><tr><td bgcolor="#e6e6e6"><b>DatasetLoader</b></td></tr><tr><td align="left">+ root, seed</td></tr><tr><td align="left" balign="left">+ load()<br/>+ partition(df)<br/>+ base_name(filename)<br/>+ leakage_report(df)</td></tr></table>>];
+    pre [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="5" bgcolor="white"><tr><td bgcolor="#e6e6e6"><b>ImagePreprocessor</b></td></tr><tr><td align="left">+ size, dark_factor</td></tr><tr><td align="left" balign="left">+ read(path)<br/>+ decode(buffer)<br/>+ process(image, mode)</td></tr></table>>];
+    feat [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="5" bgcolor="white"><tr><td bgcolor="#e6e6e6"><b>FeatureExtractor</b></td></tr><tr><td align="left" balign="left">+ names()<br/>+ family(name)<br/>+ extract(processed)</td></tr></table>>];
+    models [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="5" bgcolor="white"><tr><td bgcolor="#e6e6e6"><b>«función» supervised_model</b></td></tr><tr><td align="left" balign="left">devuelve Pipeline:<br/>escalado, PCA opcional, KNN o SVM</td></tr></table>>];
+    anom [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="5" bgcolor="white"><tr><td bgcolor="#e6e6e6"><b>PCAAnomalyDetector</b></td></tr><tr><td align="left" balign="left">+ variance, quantile<br/>+ scaler_, pca_, threshold_</td></tr><tr><td align="left" balign="left">+ fit(X, y)<br/>+ calibrate(X, y)<br/>+ feature_errors(X)<br/>+ score_samples(X)<br/>+ predict(X)</td></tr></table>>];
+    explorer [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="5" bgcolor="white"><tr><td bgcolor="#e6e6e6"><b>PCAExplorer</b></td></tr><tr><td align="left">+ scaler, pca, cumulative</td></tr><tr><td align="left" balign="left">+ fit(X, names)<br/>+ project(X)<br/>+ reconstruct(X, k)</td></tr></table>>];
+    evalu [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="5" bgcolor="white"><tr><td bgcolor="#e6e6e6"><b>«módulo» evaluation</b></td></tr><tr><td align="left" balign="left">+ metrics(y, predicted)<br/>+ bootstrap_f1(...)</td></tr></table>>];
+  }
+  files [shape=cylinder, style=filled, fillcolor="#fff8d8", label="Artefactos\nmodels/*.joblib\nresults/*.csv", margin=0.15];
+  app -> pages; pages -> analyzer; pages -> files [xlabel="lee"]; analyzer -> analysis [xlabel="crea"];
+  analyzer -> files [xlabel="carga"]; analyzer -> pre; 
+  analyzer -> feat [style=solid, arrowtail=diamond, dir=both, arrowhead=none];
+  main -> runner; main -> diagram; runner -> config [style=solid, arrowtail=odiamond, dir=both, arrowhead=none];
+  runner -> loader [style=solid, arrowtail=diamond, dir=both, arrowhead=none];
+  runner -> pre; runner -> feat; runner -> models; runner -> anom; runner -> explorer; runner -> evalu;
+  runner -> files [xlabel="genera"];
 }
