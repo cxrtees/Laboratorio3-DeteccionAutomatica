@@ -80,7 +80,7 @@ def fruit_selector(key, horizontal=True):
 
 def image_input(fruit, key):
     """Imagen BGR subida por el usuario o elegida entre las muestras de test."""
-    source = st.radio('Origen de la imagen', ['Muestra del conjunto de prueba', 'Subir fotografía'],
+    source = st.radio('Origen de la imagen', ['Imagen de ejemplo', 'Subir fotografía'],
                       horizontal=True, key=f'{key}_source')
     if source == 'Subir fotografía':
         upload = st.file_uploader('Imagen JPG o PNG', type=['jpg', 'jpeg', 'png'], key=f'{key}_upload')

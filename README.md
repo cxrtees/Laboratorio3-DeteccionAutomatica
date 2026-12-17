@@ -1,5 +1,7 @@
 # FrutiScan
 
+**Integrantes:** Catalina Rojas, Emanuel Loza y Benjamín Cortés
+
 Detección automática del deterioro visible en manzanas, plátanos y naranjas mediante visión por computador y
 análisis de componentes principales (PCA). Laboratorio 3 de Programación Científica, Universidad Católica del Norte.
 

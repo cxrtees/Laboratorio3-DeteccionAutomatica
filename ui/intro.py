@@ -10,6 +10,7 @@ DATASET = 'https://www.kaggle.com/datasets/sriramr/fruits-fresh-and-rotten-for-c
 
 def render():
     st.title('Detección automática del deterioro en frutas')
+    st.caption('Integrantes: Catalina Rojas, Emanuel Loza y Benjamín Cortés')
     st.markdown('''
 ### Problema y motivación
 En predios agrícolas, supermercados y centros de distribución, separar la fruta deteriorada es clave para

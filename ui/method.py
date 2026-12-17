@@ -103,14 +103,15 @@ Rombo lleno: composición. Rombo vacío: agregación. Línea discontinua: depend
 
 
 def _server():
-    st.markdown('La experimentación se ejecuta en el servidor de la UCN. La extracción de características se reparte '
+    st.markdown('La experimentación completa se ejecutó en el servidor de la UCN (equipo «enterprise») con 1, 2, 4, 8 y 16 '
+                'procesos; los tiempos están en *Resultados y discusión*. La extracción de características se reparte '
                 'entre los núcleos disponibles, porque cada imagen se procesa de forma independiente. Los '
                 'clasificadores se ajustan en serie para que los tiempos sean comparables.')
     info = run_info()
     if info is None:
         st.warning('Aún no hay un registro de ejecución.')
         return
-    st.markdown('**Registro de la ejecución que generó estos resultados**')
+    st.markdown('**Registro de la ejecución que generó los modelos incluidos**')
     labels = {'inicio': 'Inicio', 'equipo': 'Equipo', 'sistema': 'Sistema', 'nucleos': 'Núcleos',
               'procesos_extraccion': 'Procesos de extracción', 'segundos_extraccion': 'Extracción (s)',
               'segundos_total': 'Tiempo total (s)', 'imagenes': 'Imágenes', 'python': 'Python'}

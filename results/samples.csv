@@ -1,55 +1,42 @@
 fruit,role,path,actual,predicted,kind,file
-apples,selected,train/freshapples/rotated_by_75_Screen Shot 2018-06-08 at 5.23.31 PM.png,0,0,correct,sample_000.png
-apples,selected,train/freshapples/rotated_by_45_Screen Shot 2018-06-08 at 5.15.34 PM.png,0,0,correct,sample_001.png
-apples,selected,test/freshapples/saltandpepper_Screen Shot 2018-06-08 at 5.00.12 PM.png,0,0,correct,sample_002.png
-apples,selected,test/freshapples/saltandpepper_Screen Shot 2018-06-08 at 5.23.31 PM.png,0,0,correct,sample_003.png
-apples,selected,test/freshapples/translation_Screen Shot 2018-06-08 at 4.59.36 PM.png,0,0,correct,sample_004.png
-apples,selected,test/freshapples/rotated_by_75_Screen Shot 2018-06-08 at 5.05.34 PM.png,0,0,correct,sample_005.png
-apples,selected,train/rottenapples/rotated_by_60_Screen Shot 2018-06-08 at 2.50.25 PM.png,1,1,correct,sample_006.png
-apples,selected,test/rottenapples/rotated_by_75_Screen Shot 2018-06-07 at 2.43.54 PM.png,1,1,correct,sample_007.png
-apples,selected,train/rottenapples/translation_Screen Shot 2018-06-08 at 2.36.31 PM.png,1,1,correct,sample_008.png
-apples,selected,train/rottenapples/translation_Screen Shot 2018-06-08 at 2.27.15 PM.png,1,1,correct,sample_009.png
-apples,selected,train/rottenapples/vertical_flip_Screen Shot 2018-06-07 at 2.23.51 PM.png,1,1,correct,sample_010.png
-apples,selected,train/rottenapples/vertical_flip_Screen Shot 2018-06-07 at 3.05.05 PM.png,1,1,correct,sample_011.png
-banana,selected,test/freshbanana/Screen Shot 2018-06-12 at 9.38.04 PM.png,0,0,correct,sample_012.png
-banana,selected,train/freshbanana/rotated_by_15_Screen Shot 2018-06-12 at 10.01.27 PM.png,0,0,correct,sample_013.png
-banana,selected,train/freshbanana/rotated_by_75_Screen Shot 2018-06-12 at 9.53.57 PM.png,0,0,correct,sample_014.png
-banana,selected,train/freshbanana/rotated_by_75_Screen Shot 2018-06-12 at 9.39.28 PM.png,0,0,correct,sample_015.png
-banana,selected,train/freshbanana/vertical_flip_Screen Shot 2018-06-12 at 10.06.38 PM.png,0,0,correct,sample_016.png
-banana,selected,train/freshbanana/Screen Shot 2018-06-12 at 9.43.48 PM.png,0,0,correct,sample_017.png
-banana,selected,train/rottenbanana/rotated_by_45_Screen Shot 2018-06-12 at 9.10.20 PM.png,1,1,correct,sample_018.png
-banana,selected,train/rottenbanana/rotated_by_75_Screen Shot 2018-06-12 at 9.27.52 PM.png,1,1,correct,sample_019.png
-banana,selected,test/rottenbanana/translation_Screen Shot 2018-06-12 at 8.59.57 PM.png,1,1,correct,sample_020.png
-banana,selected,train/rottenbanana/vertical_flip_Screen Shot 2018-06-12 at 8.47.41 PM.png,1,1,correct,sample_021.png
-banana,selected,train/rottenbanana/saltandpepper_Screen Shot 2018-06-12 at 8.58.38 PM.png,1,1,correct,sample_022.png
-banana,selected,train/rottenbanana/rotated_by_30_Screen Shot 2018-06-12 at 8.52.01 PM.png,1,1,correct,sample_023.png
-oranges,selected,test/freshoranges/saltandpepper_Screen Shot 2018-06-12 at 11.58.56 PM.png,0,0,correct,sample_024.png
-oranges,selected,train/freshoranges/vertical_flip_Screen Shot 2018-06-13 at 12.20.39 AM.png,0,0,correct,sample_025.png
-oranges,selected,train/freshoranges/vertical_flip_Screen Shot 2018-06-13 at 12.07.32 AM.png,0,0,correct,sample_026.png
-oranges,selected,train/freshoranges/rotated_by_15_Screen Shot 2018-06-13 at 12.06.15 AM.png,0,0,correct,sample_027.png
-oranges,selected,test/freshoranges/saltandpepper_Screen Shot 2018-06-12 at 11.58.18 PM.png,0,0,correct,sample_028.png
-oranges,selected,train/freshoranges/Screen Shot 2018-06-12 at 11.55.48 PM.png,0,0,correct,sample_029.png
-oranges,selected,test/rottenoranges/rotated_by_15_Screen Shot 2018-06-12 at 11.26.44 PM.png,1,1,correct,sample_030.png
-oranges,selected,train/rottenoranges/translation_Screen Shot 2018-06-12 at 11.42.45 PM.png,1,1,correct,sample_031.png
-oranges,selected,train/rottenoranges/rotated_by_45_Screen Shot 2018-06-12 at 11.27.30 PM.png,1,1,correct,sample_032.png
-oranges,selected,train/rottenoranges/rotated_by_15_Screen Shot 2018-06-12 at 11.25.11 PM.png,1,1,correct,sample_033.png
-oranges,selected,train/rottenoranges/rotated_by_75_Screen Shot 2018-06-12 at 11.45.17 PM.png,1,1,correct,sample_034.png
-oranges,selected,train/rottenoranges/rotated_by_75_Screen Shot 2018-06-12 at 11.31.24 PM.png,1,1,correct,sample_035.png
-apples,selected,test/freshapples/Screen Shot 2018-06-08 at 5.24.19 PM.png,0,1,error,sample_036.png
-apples,selected,test/freshapples/rotated_by_45_Screen Shot 2018-06-08 at 5.20.51 PM.png,0,1,error,sample_037.png
-apples,selected,test/freshapples/rotated_by_60_Screen Shot 2018-06-08 at 5.20.51 PM.png,0,1,error,sample_038.png
-apples,selected,test/freshapples/rotated_by_75_Screen Shot 2018-06-08 at 5.19.15 PM.png,0,1,error,sample_039.png
-apples,selected,test/freshapples/saltandpepper_Screen Shot 2018-06-08 at 5.24.19 PM.png,0,1,error,sample_040.png
-apples,selected,test/freshapples/translation_Screen Shot 2018-06-08 at 5.20.51 PM.png,0,1,error,sample_041.png
-banana,selected,test/freshbanana/rotated_by_45_Screen Shot 2018-06-12 at 9.53.22 PM.png,0,1,error,sample_042.png
-banana,selected,test/freshbanana/rotated_by_75_Screen Shot 2018-06-12 at 9.53.22 PM.png,0,1,error,sample_043.png
-banana,selected,train/freshbanana/Screen Shot 2018-06-12 at 9.53.22 PM.png,0,1,error,sample_044.png
-banana,selected,train/freshbanana/rotated_by_15_Screen Shot 2018-06-12 at 9.53.22 PM.png,0,1,error,sample_045.png
-banana,selected,train/freshbanana/rotated_by_30_Screen Shot 2018-06-12 at 9.53.22 PM.png,0,1,error,sample_046.png
-banana,selected,train/freshbanana/rotated_by_60_Screen Shot 2018-06-12 at 9.53.22 PM.png,0,1,error,sample_047.png
-oranges,selected,test/freshoranges/rotated_by_45_Screen Shot 2018-06-13 at 12.01.49 AM.png,0,1,error,sample_048.png
-oranges,selected,test/freshoranges/saltandpepper_Screen Shot 2018-06-12 at 11.56.35 PM.png,0,1,error,sample_049.png
-oranges,selected,test/rottenoranges/Screen Shot 2018-06-12 at 11.32.09 PM.png,1,0,error,sample_050.png
-oranges,selected,test/rottenoranges/rotated_by_45_Screen Shot 2018-06-12 at 11.23.19 PM.png,1,0,error,sample_051.png
-oranges,selected,test/rottenoranges/translation_Screen Shot 2018-06-12 at 11.20.30 PM.png,1,0,error,sample_052.png
-oranges,selected,test/rottenoranges/translation_Screen Shot 2018-06-12 at 11.32.09 PM.png,1,0,error,sample_053.png
+apples,selected,dataset/train/freshapples/rotated_by_15_Screen Shot 2018-06-12 at 00039.jpg,0,0,correct,sample_000.png
+apples,selected,dataset/test/freshapples/saltandpepper_Screen Shot 2018-06-12 at 00026.jpg,0,0,correct,sample_001.png
+apples,selected,dataset/test/freshapples/Screen Shot 2018-06-12 at 00085.jpg,0,0,correct,sample_002.png
+apples,selected,dataset/test/freshapples/Screen Shot 2018-06-12 at 00120.jpg,0,0,correct,sample_003.png
+apples,selected,dataset/train/freshapples/rotated_by_15_Screen Shot 2018-06-12 at 00097.jpg,0,1,error,sample_004.png
+apples,selected,dataset/train/freshapples/rotated_by_15_Screen Shot 2018-06-12 at 00070.jpg,0,0,correct,sample_005.png
+apples,selected,dataset/train/rottenapples/saltandpepper_Screen Shot 2018-06-12 at 00038.jpg,1,1,correct,sample_006.png
+apples,selected,dataset/train/rottenapples/Screen Shot 2018-06-12 at 00017.jpg,1,1,correct,sample_007.png
+apples,selected,dataset/test/rottenapples/Screen Shot 2018-06-12 at 00035.jpg,1,1,correct,sample_008.png
+apples,selected,dataset/train/rottenapples/rotated_by_15_Screen Shot 2018-06-12 at 00042.jpg,1,1,correct,sample_009.png
+apples,selected,dataset/train/rottenapples/saltandpepper_Screen Shot 2018-06-12 at 00032.jpg,1,1,correct,sample_010.png
+apples,selected,dataset/train/rottenapples/rotated_by_15_Screen Shot 2018-06-12 at 00025.jpg,1,1,correct,sample_011.png
+banana,selected,dataset/train/freshbanana/Screen Shot 2018-06-12 at 00043.jpg,0,0,correct,sample_012.png
+banana,selected,dataset/train/freshbanana/rotated_by_15_Screen Shot 2018-06-12 at 00024.jpg,0,0,correct,sample_013.png
+banana,selected,dataset/test/freshbanana/Screen Shot 2018-06-12 at 00035.jpg,0,0,correct,sample_014.png
+banana,selected,dataset/train/freshbanana/saltandpepper_Screen Shot 2018-06-12 at 00029.jpg,0,0,correct,sample_015.png
+banana,selected,dataset/train/freshbanana/rotated_by_15_Screen Shot 2018-06-12 at 00049.jpg,0,0,correct,sample_016.png
+banana,selected,dataset/train/freshbanana/Screen Shot 2018-06-12 at 00029.jpg,0,0,correct,sample_017.png
+banana,selected,dataset/train/rottenbanana/Screen Shot 2018-06-12 at 00001.jpg,1,1,correct,sample_018.png
+banana,selected,dataset/test/rottenbanana/rotated_by_15_Screen Shot 2018-06-12 at 00008.jpg,1,1,correct,sample_019.png
+banana,selected,dataset/train/rottenbanana/rotated_by_15_Screen Shot 2018-06-12 at 00035.jpg,1,1,correct,sample_020.png
+banana,selected,dataset/train/rottenbanana/Screen Shot 2018-06-12 at 00027.jpg,1,1,correct,sample_021.png
+banana,selected,dataset/train/rottenbanana/Screen Shot 2018-06-12 at 00012.jpg,1,1,correct,sample_022.png
+banana,selected,dataset/train/rottenbanana/rotated_by_15_Screen Shot 2018-06-12 at 00027.jpg,1,1,correct,sample_023.png
+oranges,selected,dataset/train/freshoranges/saltandpepper_Screen Shot 2018-06-12 at 00022.jpg,0,0,correct,sample_024.png
+oranges,selected,dataset/train/freshoranges/rotated_by_15_Screen Shot 2018-06-12 at 00027.jpg,0,0,correct,sample_025.png
+oranges,selected,dataset/train/freshoranges/Screen Shot 2018-06-12 at 00007.jpg,0,0,correct,sample_026.png
+oranges,selected,dataset/test/freshoranges/saltandpepper_Screen Shot 2018-06-12 at 00041.jpg,0,0,correct,sample_027.png
+oranges,selected,dataset/train/freshoranges/Screen Shot 2018-06-12 at 00027.jpg,0,0,correct,sample_028.png
+oranges,selected,dataset/train/freshoranges/saltandpepper_Screen Shot 2018-06-12 at 00007.jpg,0,0,correct,sample_029.png
+oranges,selected,dataset/train/rottenoranges/rotated_by_15_Screen Shot 2018-06-12 at 00001.jpg,1,1,correct,sample_030.png
+oranges,selected,dataset/train/rottenoranges/Screen Shot 2018-06-12 at 00011.jpg,1,1,correct,sample_031.png
+oranges,selected,dataset/train/rottenoranges/Screen Shot 2018-06-12 at 00036.jpg,1,1,correct,sample_032.png
+oranges,selected,dataset/test/rottenoranges/saltandpepper_Screen Shot 2018-06-12 at 00036.jpg,1,1,correct,sample_033.png
+oranges,selected,dataset/test/rottenoranges/saltandpepper_Screen Shot 2018-06-12 at 00006.jpg,1,1,correct,sample_034.png
+oranges,selected,dataset/train/rottenoranges/Screen Shot 2018-06-12 at 00006.jpg,1,1,correct,sample_035.png
+apples,selected,dataset/test/freshapples/saltandpepper_Screen Shot 2018-06-12 at 00096.jpg,0,1,error,sample_036.png
+apples,selected,dataset/train/freshapples/Screen Shot 2018-06-12 at 00097.jpg,0,1,error,sample_037.png
+apples,selected,dataset/train/freshapples/rotated_by_15_Screen Shot 2018-06-12 at 00099.jpg,0,0,correct,sample_038.png
+banana,selected,dataset/train/freshbanana/rotated_by_15_Screen Shot 2018-06-12 at 00016.jpg,0,1,error,sample_039.png
+banana,selected,dataset/train/freshbanana/saltandpepper_Screen Shot 2018-06-12 at 00018.jpg,0,1,error,sample_040.png

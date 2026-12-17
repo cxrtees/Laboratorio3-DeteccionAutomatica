@@ -3,6 +3,10 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
+# El servidor limita los hilos por usuario. Sin esto, OpenBLAS intenta crear uno por
+# núcleo y, si falla, interrumpe el programa con KeyboardInterrupt.
+export OPENBLAS_NUM_THREADS="${OPENBLAS_NUM_THREADS:-1}" OMP_NUM_THREADS="${OMP_NUM_THREADS:-1}"
+
 PYTHON="${PYTHON:-python3}"
 [ -d .venv ] || "$PYTHON" -m venv .venv
 .venv/bin/pip install --quiet -r requirements.txt

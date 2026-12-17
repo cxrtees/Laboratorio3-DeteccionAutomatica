@@ -159,13 +159,15 @@ def _leakage(fruit):
 def _examples(fruit):
     samples = table('samples')
     samples = samples[samples.fruit == fruit]
+    st.caption('Imágenes de ejemplo incluidas con la aplicación, clasificadas con el modelo final. '
+               'Las métricas de las otras pestañas se calculan con el conjunto de test completo.')
     for kind, title in (('error', 'Errores del modelo seleccionado'), ('correct', 'Aciertos')):
         st.markdown(f'#### {title}')
         rows = samples[samples.kind == kind]
         if kind == 'correct':
             rows = rows.groupby('actual').head(3)
         if rows.empty:
-            st.write('El modelo no cometió errores en test para esta fruta.')
+            st.write('No hay errores entre las imágenes de ejemplo de esta fruta.')
         for column, row in zip(st.columns(6), rows.itertuples()):
             column.image(rgb(sample_image(row.file)), use_container_width=True,
                          caption=f'Real: {LABELS[row.actual].lower()}. Predicha: {LABELS[row.predicted].lower()}')
