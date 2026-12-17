@@ -1,0 +1,46 @@
+Extrayendo características de 13599 imágenes (4 procesos)
+[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.
+[Parallel(n_jobs=4)]: Done 1352 tasks      | elapsed:   21.0s
+[Parallel(n_jobs=4)]: Done 6152 tasks      | elapsed:  1.3min
+[Parallel(n_jobs=4)]: Done 13532 tasks      | elapsed:  2.7min
+[Parallel(n_jobs=4)]: Done 13599 out of 13599 | elapsed:  2.7min finished
+Experimentando: apples
+Experimentando: banana
+Experimentando: oranges
+  fruit           role  method         mode  pca  components  accuracy       f1
+ apples       baseline     SVM hsv_enhanced none          75  0.940476 0.949066
+ apples supervised_pca     SVM hsv_enhanced  0.9          23  0.929563 0.940084
+ apples        anomaly Anomaly          hsv  0.8          14  0.753968 0.764706
+ apples       selected     SVM hsv_enhanced  0.9          23  0.929563 0.940084
+ banana       baseline     KNN hsv_enhanced none          75  0.967196 0.971895
+ banana supervised_pca     KNN         otsu  0.8          16  0.989418 0.990958
+ banana        anomaly Anomaly         otsu  0.8          14  0.934392 0.946181
+ banana       selected     KNN         otsu  0.8          16  0.989418 0.990958
+oranges       baseline     SVM hsv_enhanced none          75  0.975452 0.975980
+oranges supervised_pca     SVM hsv_enhanced  0.9          23  0.961240 0.961735
+oranges        anomaly Anomaly          hsv  0.9          21  0.816537 0.802228
+oranges       selected     SVM hsv_enhanced  0.9          23  0.961240 0.961735
+Resultados en results | Modelos en models
+	Command being timed: "python -u main.py --jobs 4"
+	User time (seconds): 331.89
+	System time (seconds): 5.70
+	Percent of CPU this job got: 149%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:45.92
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 386172
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1247
+	Minor (reclaiming a frame) page faults: 337699
+	Voluntary context switches: 68567
+	Involuntary context switches: 82494
+	Swaps: 0
+	File system inputs: 8085792
+	File system outputs: 26904
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

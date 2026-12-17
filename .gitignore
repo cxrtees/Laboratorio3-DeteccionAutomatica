@@ -8,4 +8,4 @@ __pycache__/
 /_to_delete/
 # El dataset se descarga desde Kaggle; sus imágenes no se redistribuyen.
 /data/
-/results/samples/
+

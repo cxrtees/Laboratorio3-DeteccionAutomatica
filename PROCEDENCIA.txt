@@ -1,0 +1,4 @@
+models/ y results/ (excepto benchmark.csv): respaldo original de la ejecución en Enterprise UCN, 2026-12-15 23:59:37 -03:00, 4 trabajadores.
+results/benchmark.csv: parche de análisis de las cinco ejecuciones UCN.
+assets/uml.dot: código fuente del ZIP final.
+assets/pipeline_v2.png y assets/uml_v2.png: regenerados fuera del servidor con generate_diagrams.py a partir de los modelos y resultados UCN y el UML del proyecto; no son los PNG originales del servidor. La regeneración usó versiones locales distintas de las del entrenamiento (scikit-learn 1.8.0 frente a 1.5.2); no se modificaron los modelos ni las métricas. Para obtener los PNG del entorno institucional, regenerarlos en el servidor con las dependencias fijadas.
